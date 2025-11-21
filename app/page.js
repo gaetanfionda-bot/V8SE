@@ -1,0 +1,1 @@
+export default function Home(){return(<div>Night Vision V8</div>)}
